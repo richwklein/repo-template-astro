@@ -19,6 +19,20 @@ For asdf-managed installations, update the pnpm plugin with `asdf plugin update 
 
 Refresh dependencies with the pinned tooling using `pnpm update`, review the manifest and lockfile diff, then run `pnpm install --frozen-lockfile`, `pnpm run verify`, and `pnpm run test:coverage`. Commit the lockfile with the approved manifest updates. Keep the five-day release age and TypeScript 6 until the lint and Astro check peers support TypeScript 7.
 
+### Weekly lockfile refresh
+
+The weekly workflow and manual dispatch refresh only `pnpm-lock.yaml` using the
+pinned Corepack pnpm, a seven-day release-age window, and no dependency scripts.
+It preserves manifest ranges and the TypeScript hold. The release bot needs its
+GitHub App installed with repository contents and pull-request write permissions
+and the `RELEASE_BOT_CLIENT_ID` and `RELEASE_BOT_PRIVATE_KEY` secrets configured.
+
+The equivalent generation command is `corepack pnpm update --lockfile-only
+--ignore-scripts --no-save --depth Infinity --minimum-release-age 10080`. Review
+the lockfile and any new install-script versions, and require normal CI before
+merging. This whole-lock refresh complements grouped Dependabot version and
+security pull requests; it does not replace their schedules or cooldowns.
+
 ## Use this template
 
 Click **Use this template → Create a new repository** on GitHub, then run through the checklist below.
