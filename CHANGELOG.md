@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.3.2](https://github.com/richwklein/repo-template-astro/compare/v0.3.1...v0.3.2) (2026-12-29)
+
+
+### Documentation
+
+* state squash-only merge policy in CONTRIBUTING ([#104](https://github.com/richwklein/repo-template-astro/issues/104)) ([49edf07](https://github.com/richwklein/repo-template-astro/commit/49edf07fb026f5bf487e06fad38f8bd4d45ff6ee))
+
+
+### Miscellaneous Chores
+
+* **deps:** refresh Astro template tooling ([#81](https://github.com/richwklein/repo-template-astro/issues/81)) ([6a2a795](https://github.com/richwklein/repo-template-astro/commit/6a2a795f688582f7c66c374ac862b9b4467d1a4e))
+* **deps:** refresh lockfile ([#105](https://github.com/richwklein/repo-template-astro/issues/105)) ([228bc9e](https://github.com/richwklein/repo-template-astro/commit/228bc9e9b5c081611b76293fcf59e3a5e73d780d))
+* **deps:** refresh lockfile ([#89](https://github.com/richwklein/repo-template-astro/issues/89)) ([b5c5dee](https://github.com/richwklein/repo-template-astro/commit/b5c5dee6b7661c77eb28991bb08eacdfd4a3810b))
+* **deps:** refresh lockfile ([#94](https://github.com/richwklein/repo-template-astro/issues/94)) ([a439ab7](https://github.com/richwklein/repo-template-astro/commit/a439ab793d8129eee53135a93a6afdc463511125))
+* **deps:** refresh lockfile ([#99](https://github.com/richwklein/repo-template-astro/issues/99)) ([60c5097](https://github.com/richwklein/repo-template-astro/commit/60c50978b3f529e23312d22d89f85055260056de))
+* **deps:** upgrade pnpm to 11.29.0 ([#87](https://github.com/richwklein/repo-template-astro/issues/87)) ([2b45d86](https://github.com/richwklein/repo-template-astro/commit/2b45d8635c6da4e64a91ea440cc6fcc2290c5476))
+
 ## [0.3.1](https://github.com/richwklein/repo-template-astro/compare/v0.3.0...v0.3.1) (2026-10-04)
 
 
